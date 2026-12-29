@@ -146,3 +146,7 @@ if (parsed.ok()) {
 - `test/udp_byte_transport_config_test.cpp` — `parseConfig()` accepts a valid config, parses optional timeouts, and rejects a missing `local_port`, missing `remote_address`, missing `remote_port`, an invalid `local_port`, or an out-of-range port.
 - `test/udp_byte_transport_test.cpp` — `create()` fails when the same local port is already bound, and a read with no datagram and a short timeout returns `0`.
 - `test/udp_byte_transport_integration_test.cpp` — two instances bound to local ports and connected to each other as peers perform a real send/receive round-trip, and a solo instance times out with no datagram.
+
+## License
+
+This repository is released under the BSD 3-Clause License (SPDX: `BSD-3-Clause`). The full terms are in [`LICENSE`](./LICENSE).
